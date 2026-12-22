@@ -62,6 +62,11 @@ model_list:
       model: elevenlabs/eleven_v4_turbo
       api_key: os.environ/ELEVENLABS_API_KEY
 
+  - model_name: elevenlabs-tts-v4
+    litellm_params:
+      model: elevenlabs/eleven_v4
+      api_key: os.environ/ELEVENLABS_API_KEY
+
   - model_name: text-embedding-3-small
     litellm_params:
       model: text-embedding-3-small
