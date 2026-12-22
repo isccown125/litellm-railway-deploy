@@ -67,6 +67,13 @@ model_list:
       model: elevenlabs/eleven_v4
       api_key: os.environ/ELEVENLABS_API_KEY
 
+  - model_name: elevenlabs-stt
+    litellm_params:
+      model: elevenlabs/scribe_v2
+      api_key: os.environ/ELEVENLABS_API_KEY
+    model_info:
+      mode: audio_transcription
+
   - model_name: text-embedding-3-small
     litellm_params:
       model: text-embedding-3-small
